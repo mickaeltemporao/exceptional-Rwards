@@ -15,15 +15,15 @@ sqrt("a")
 
 To install from GitHub:
 ```r
-devtools::install_github("mickaeltemporao/exceptional-Rwards")
-library(Rwards)
+devtools::install_github("mickaeltemporao/rwards")
+library(rwards)
 
 sqrt("a")
 ```
 
 Prefer a cyberpunk flavour of level titles? Set this option (before or after loading):
 ```r
-options(Rwards.theme = "cyberpunk")
+options(rwards.theme = "cyberpunk")
 ```
 
 ## Contributing
@@ -35,5 +35,5 @@ Contributions are very welcome! Whether it's adding new features, expanding tran
 The development of some features and tests in this package were accelerated with the assistance of an AI coding assistant.
 
 <!-- badges: start -->
-  [![R-CMD-check](https://github.com/mickaeltemporao/exceptional-Rwards/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/mickaeltemporao/exceptional-Rwards/actions/workflows/R-CMD-check.yaml)
+  [![R-CMD-check](https://github.com/mickaeltemporao/rwards/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/mickaeltemporao/rwards/actions/workflows/R-CMD-check.yaml)
   <!-- badges: end -->

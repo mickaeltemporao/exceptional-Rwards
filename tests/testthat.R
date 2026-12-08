@@ -1,4 +1,4 @@
 library(testthat)
-library(Rwards)
+library(rwards)
 
-test_check("Rwards")
+test_check("rwards")
