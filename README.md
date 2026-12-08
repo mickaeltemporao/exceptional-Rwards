@@ -16,14 +16,14 @@ sqrt("a")
 To install from GitHub:
 ```r
 devtools::install_github("mickaeltemporao/exceptional-Rwards")
-library(Rwards)
+library(rwards)
 
 sqrt("a")
 ```
 
 Prefer a cyberpunk flavour of level titles? Set this option (before or after loading):
 ```r
-options(Rwards.theme = "cyberpunk")
+options(rwards.theme = "cyberpunk")
 ```
 
 ## Contributing

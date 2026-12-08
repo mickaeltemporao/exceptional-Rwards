@@ -15,17 +15,17 @@ test_that("Level XP and titles are calculated correctly", {
   expect_equal(info_max$title, "Mastermind")
   
   # Cyberpunk theme
-  options(Rwards.theme = "cyberpunk")
+  options(rwards.theme = "cyberpunk")
   info_cyber <- get_level_info(500)
   expect_equal(info_cyber$title, "Neon Scout")
   
   # Fallback to basic if invalid theme
-  options(Rwards.theme = "invalid_theme")
+  options(rwards.theme = "invalid_theme")
   info_fallback <- get_level_info(500)
   expect_equal(info_fallback$title, "Explorer")
   
   # Reset options
-  options(Rwards.theme = "basic")
+  options(rwards.theme = "basic")
 })
 
 test_that("XP tracking increments correctly", {

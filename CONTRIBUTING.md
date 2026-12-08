@@ -1,4 +1,4 @@
-# Contributing to Rwards
+# Contributing to rwards
 
 Contributions are welcome! Please feel free to submit issues and pull requests to help make the R learning experience better for everyone.
 
@@ -22,7 +22,7 @@ Contributions are welcome! Please feel free to submit issues and pull requests t
 We are building a tool to encourage newcomers, so there are many ways you can help beyond just code:
 
 ### Translations
-We want `Rwards` to be accessible globally. If you're fluent in another language, contributing translations for our encouraging messages, reward notifications, and documentation would be incredible. Open an issue to let us know which language you'd like to help with!
+We want `rwards` to be accessible globally. If you're fluent in another language, contributing translations for our encouraging messages, reward notifications, and documentation would be incredible. Open an issue to let us know which language you'd like to help with!
 
 ### Themes and Visuals
 Since the package relies on `crayon` and `progress` for terminal output, any ideas to make the terminal experience more engaging are highly welcome! You can contribute:

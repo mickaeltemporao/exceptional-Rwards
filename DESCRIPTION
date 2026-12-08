@@ -1,4 +1,4 @@
-Package: Rwards
+Package: rwards
 Version: 0.1.0
 Title: Reward Users for Discovering Bugs
 Authors@R: c(

@@ -45,7 +45,7 @@ get_level_info <- function(xp) {
     level <- length(xp_thresholds) # Max level cap
   }
   
-  theme_name <- getOption("Rwards.theme", default = "basic")
+  theme_name <- getOption("rwards.theme", default = "basic")
   if (!theme_name %in% names(level_themes)) {
     theme_name <- "basic"
   }
