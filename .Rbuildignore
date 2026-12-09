@@ -7,3 +7,4 @@
 ^\.quarto$
 ^CONTRIBUTING\.md$
 ^README_files$
+^CRAN-SUBMISSION$
