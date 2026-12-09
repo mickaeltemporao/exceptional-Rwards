@@ -28,7 +28,7 @@ options(rwards.theme = "cyberpunk")
 
 ## Contributing
 
-Contributions are very welcome! Whether it's adding new features, expanding translations, or designing new themes, we'd love your help to make learning R more fun. Please see our [Contributing Guidelines](CONTRIBUTING.md) for more details.
+Contributions are very welcome! Whether it's adding new features, expanding translations, or designing new themes, we'd love your help to make learning R more fun. Please see our [Contributing Guidelines](https://github.com/mickaeltemporao/rwards/blob/main/CONTRIBUTING.md) for more details.
 
 ## AI Acknowledgement
 
