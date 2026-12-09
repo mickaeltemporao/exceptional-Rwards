@@ -18,3 +18,5 @@ Encoding: UTF-8
 License: GPL-3
 Roxygen: list(markdown = TRUE)
 Config/roxygen2/version: 8.0.0
+URL: https://github.com/mickaeltemporao/rwards
+BugReports: https://github.com/mickaeltemporao/rwards/issues
