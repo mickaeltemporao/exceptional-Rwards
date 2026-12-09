@@ -1,5 +1,5 @@
 Package: rwards
-Version: 0.1.0
+Version: 0.1.1
 Title: Reward Users for Discovering Bugs
 Authors@R: c(
     person("Alexandre", "Fortier-Chouinard", role = "aut"),
